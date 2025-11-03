@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    min-height: 100vh;
+    background: url(images/backgroundbg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+nav{
+    width: 100%;
+    background-color: black;
+    padding: 20px 10px;
+}
+
+.container{
+    width: 80%;
+    margin: 0px auto;
+}
+
+
+.logo{
+    float: left;
+}
+
+.logo a{
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 36px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: all 1s;
+}
+
+.logo A:hover{
+    color: greenyellow;
+}
+
+.main-nav{
+    float: right;
+}
+
+.main-nav ul li{
+    display: inline-block;
+}
+
+.main-nav ul li a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: white;
+    font-size: 26px;
+    margin: 0px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: all 1s;
+}
+
+.main-nav UL li a:hover{
+    color: greenyellow;
+}
+
+.hero{
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.hero h2{
+    margin-top: 100px;
+    font-size: 48px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-transform: capitalize;
+}
+
+hr{
+    border: 1px solid #61c2f7;
+    width: 70%;
+    margin: 15px auto;
+}
+
+.hero p{
+    color: white;
+    font-size: 26px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+
+
+.button a{
+    padding: 10px 20px;
+    border: 1px solid #61c2f7;
+    text-decoration: none;
+    color: white;
+    margin-left: 600px;
+    margin-top: 100px;
+    text-transform: uppercase;
+}
+
+.design{ 
+text-align: center; 
+padding: 30px 0; 
+background-color: #eee; 
+} 
+.design h2{ 
+font-size: 36px; 
+letter-spacing:  2px; 
+font-family: Arial, Helvetica, sans-serif; 
+} 
+.design p{ 
+font-size: 18px; 
+color: #828282; 
+text-align: justify; 
+font-family: Arial, Helvetica, sans-serif; 
+line-height: 1.5; margin-top: 30px; 
+}
+
+.icons{ 
+padding: 50px 0px; 
+} 
+.row{ 
+width: 90%; 
+margin: auto; 
+} 
+.icon{ 
+float: left; 
+width: 30%; 
+margin-right: 30px; 
+text-align: center; 
+} 
+.icon i { 
+background-color: #61c2f7; 
+padding: 22px; 
+color: white; 
+font-size: 36px; 
+margin-bottom: 15px; 
+width: 80px;
+} 
+.icon h3{ 
+font-family: Arial; 
+letter-spacing: 1px; 
+color: black; 
+} 
+.icon p{ 
+font-size: 18px; 
+color: #828282; 
+line-height: 1.5; 
+font-family: Arial, Helvetica, sans-serif; 
+}
+
+.gallery{ 
+    padding: 50px 0px; 
+} 
+ 
+.info{ 
+    text-align: center; 
+} 
+.info h2{ 
+    font-size: 36px; 
+    letter-spacing:  1px; 
+    font-family: Arial, Helvetica, sans-serif; 
+    font-weight: bold; 
+    text-transform: uppercase; 
+    color: black; 
+} 
+.info p{ 
+    font-size: 18px; 
+    font-family: Arial, Helvetica, sans-serif; 
+color: #828282; 
+margin-bottom: 25px; 
+}
+
+
+.x-row{ 
+    width: 100%; 
+} 
+.x-row .item{ 
+    width: 31%; 
+    margin: 1%; 
+float: left; 
+} 
+.x-row .item img{ 
+    width: 100%; 
+}
+.x-row .item{ 
+width: 31%; 
+margin: 1%; 
+float: left; 
+position: relative; 
+} 
+.overlay{ 
+    position: absolute; 
+    top: 0; right: 0; bottom: 0; left: 0; 
+    background-color: rgba(28, 154, 238, .4); 
+    text-align: center; 
+} 
+ 
+.overlay i{ 
+    color: white; 
+font-size: 50px; 
+margin-top: 150px; 
+margin-left: 20px; 
+} 
+.overlay{ 
+position: absolute; 
+top: 0; right: 0; bottom: 0; left: 0; 
+background-color: rgba(28, 154, 238, .8); 
+text-align: center; 
+display: none; 
+} 
+.item:hover  .overlay{ 
+display: block; 
+}
+
+.contact{ 
+background-image:url(images/WhatsApp\ Image\ 2025-10-10\ at\ 12.00.07_1b1ee3ce.jpg); 
+background-size: cover; 
+height: 100vh; 
+padding: 50px 0; 
+position: relative; 
+} 
+
+
+.contact-overlay { 
+position: absolute; 
+top: 0; 
+right: 0; 
+left: 0; 
+bottom: 0; 
+background-color: rgba(45, 57, 80,.8); 
+}
+
+ 
+.contact-info { 
+text-align: center; 
+margin-top: 100px; 
+}
+
+
+.contact-info h2 { 
+font-size: 35px; 
+font-family: Arial, Helvetica, sans-serif; 
+font-weight: bold; 
+text-transform: uppercase; 
+letter-spacing: 1px; 
+color: white; 
+}
+
+
+.contact-info p { 
+color: #828281; 
+font-size: 18px; 
+font-family: Arial, Helvetica, sans-serif; 
+margin-bottom: 40px; 
+ 
+}
+
+
+.contact-form { 
+width: 600px; 
+text-align: center; 
+margin: 20px auto; 
+}
+
+
+.contact-form input[type=text],input[type=email], textarea { 
+width: 600px; 
+padding: 15px; 
+margin-bottom: 15px; 
+background: transparent; 
+display: block; 
+}
+
+
+span { 
+background: transparent; 
+padding: 10px 30px; 
+color: white; 
+font-size: 16px; 
+margin-left: 40px; 
+color: white;  
+float: left; 
+}
+
+
+input[type=checkbox]{ 
+margin-right: 20px; 
+}
+
+
+input[type=submit]{ 
+background: transparent; 
+padding: 10px 30px; 
+color: white; 
+font-size: 16px; 
+border: solid 1px #61c2f7; 
+} 
+
+
+.footer{ 
+padding: 25px; 
+background-color: #eee; 
+text-align: right; 
+} 
+.footer a{ 
+text-decoration: none; 
+font-size: 36px; 
+margin: 5px; 
+color: #61c2f7;
+} 
+
